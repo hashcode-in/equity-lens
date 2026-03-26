@@ -1,0 +1,74 @@
+# ── Secrets / credentials ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+**/.env
+**/.env.local
+**/.env.production
+**/.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# ── Interview / personal docs ─────────────────────────────────────────────────
+INTERVIEW_PREP.md
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Node / TypeScript ─────────────────────────────────────────────────────────
+node_modules/
+dist/
+*.js.map
+*.tsbuildinfo
+
+# ── Documents / uploads (potentially contain PII / proprietary filings) ───────
+backend/documents/
+documents/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ── Docker volumes / local data ───────────────────────────────────────────────
+postgres_data/
+redis_data/
+grafana_data/
+prometheus_data/
+
+# ── Celery ────────────────────────────────────────────────────────────────────
+celerybeat-schedule
+celerybeat.pid
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
